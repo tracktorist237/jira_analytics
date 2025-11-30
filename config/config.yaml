@@ -1,0 +1,12 @@
+jira:
+  base_url: "https://issues.apache.org/jira"
+  project_key: "KAFKA"
+  timeout: 30
+
+analytics:
+  max_results: 1000
+  top_users_count: 30
+
+visualization:
+  output_dir: "output"
+  dpi: 300
